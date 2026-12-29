@@ -16,15 +16,12 @@
         align-items: center;
         justify-content: top;
         flex-direction: column;
-        
         gap: 30px; padding: 30px;
-
     }
     .footer {
         color: white;
         background-color: white;
         width: 100%;
-
     }
 
 /* Header */
@@ -37,15 +34,12 @@
         cursor: crosshair;
         box-shadow: 0px 0px 10px white;
         z-index: 5;
-
     }
     .spacer {
         width: 100%; height: 90px;
-        background-color: red;
-        box-shadow: 0px 0px 10px red;
-        
+        background-color: white;
+        box-shadow: 0px 0px 10px white;
     }
-
     .headerFIXED {
         width: 500px;
         position: fixed;
@@ -55,7 +49,6 @@
         width: 5%;
         margin: 20px;
     }
-
     .menubutton:hover {
         transform: scale(.9);
         cursor: pointer;
@@ -63,6 +56,22 @@
     
    
 /* Elements */
+    .albumtitle {
+        color: black;
+        font-family: 'Times New Roman', Times, serif; font-size: 24px;
+        text-align: center;
+    }
+    .coverart {
+        width: 25%;
+        border-style: outset; border-width: 10px;  border-color: grey;
+        
+    }
+    .greyfill {
+        width: 100%;
+        color: rgba(171, 171, 171, 0.439);
+        opacity: 0%;
+        animation-timeline: ;
+    }
     .CDcase {
         width: 33vw; height: auto; aspect-ratio: 1/1 !important;
         align-self: center;
@@ -77,18 +86,6 @@
         cursor: pointer;
     }
 
-    .ytembedbox {
-        width: 100%;
-        display: flex;
-        justify-content: center; align-items: center;
-    }
-    .ytembed { 
-        display: block !important;
-        width: 33% !important; height: auto !important;
-        aspect-ratio: 16/9 !important;
-
-        border-style: outset; border-width: 10px;  border-color: grey;
-    }
     .linkbox {
         display: flex;
         width: 50%;
@@ -104,19 +101,17 @@
         color: #1600ba;
     }
     .charactercontainer {
-        margin-top: 500px; margin-bottom: 500px;
+        margin-bottom: 500px; margin-top: 500px;
         display: flex; justify-content: center; align-items: center;
         width: 250px; height: 250px;
     }
     .gilbert {
         width: 100%; height: auto; aspect-ratio: 1/1;
-        margin: 25%;
         object-fit: contain;
         animation: characterswap; animation-duration: 3s; animation-iteration-count: infinite;
     }
     .namelessfaceless {
         width: 50%; height: auto; aspect-ratio: 1/1;
-        margin: 25%;
         object-fit: contain;
         animation: characterswapINVERSE; animation-duration: 3s; animation-iteration-count: infinite;
     }
@@ -141,16 +136,20 @@
     }
     
     .socialmediabtnscontainer {
-        width: auto;
+        width: 100%;
         display: flex;
         justify-content: center; align-items: center;
         margin: 20px;
+        z-index: 5;
+        background-color: white;
     }
     .socialmediabtnscontainerMOBILE {
         width: auto;
         display: none;
         justify-content: center; align-items: center;
         margin: 0%;
+        z-index: 5;
+        background-color: white;
     }
     .socialmediabtn {
         display: flex; justify-content: center; align-items: center;
@@ -175,8 +174,14 @@
     .pictures {
         display: block;
         width: 50vw; height: auto;
-        margin-bottom: 300px;
+        border-style: none;
+        box-shadow: 0px 0px 10px blue;
         z-index: 9;
+    }
+    .footertxt {
+        font-family: 'Times New Roman', Times, serif; 
+        font-size: 16px; 
+        margin-bottom: 500px;
     }
 
 /*
@@ -396,6 +401,7 @@ Retrieved 2026-09-17, License - CC BY-SA 4.0 */
             align-items: center !important;
             justify-content: center !important;
             z-index: 1 !important;
+            margin: 0px !important;
         }
 /* Hover */
         .ecsp .ecwid-btn:hover,
@@ -411,12 +417,10 @@ Retrieved 2026-09-17, License - CC BY-SA 4.0 */
             .spacer {height: 90px;}
 
             .linkbox {margin-top: -25px;}
-            .ytembed {width: 75% !important;}
             .in {font-size: 32px;}
             .meanwhile {font-size: 32px;}
             .streamLINK {font-size: 36px}
-            .coverart {width: 75%;}
-            .backcoverart {display: none;}
+            .coverart {width: 50%;}
 
             .play-button {height: 64px; width: 64px;}
             .playspeedicon {font-size: 3vw;}
@@ -447,19 +451,42 @@ Retrieved 2026-09-17, License - CC BY-SA 4.0 */
 </style>
 
 <body>
-<!--Header-->
-    <div class="spacer"></div>
-        
-    <div class="headerFIXEDBOX">
 
 
-<!--Strawberry Perfect-->
-        <img src="https://Noah-Website-Assets.s3.us-west-000.backblazeb2.com/Strawberry+Perfect/strawberry+perfect+horizontal+5.png" 
-            alt="Strawberry Perfect" 
-            class="headerFIXED">
+<!--Page Container-->
+        <div class="container">  
 
-    
-        <div class="blankspaceforalignment">asdf</div>
+<!--Title-->
+<img class="coverart" src="https://Noah-Website-Assets.s3.us-west-000.backblazeb2.com/what_a_needle_means_to_me/Visual/7_26.png" alt="">  
+<p class="albumtitle">"
+    <b>what a needle means to me</b>"<br>
+    <i style="font-size: 66.6%;">ambient work from december 2026</i>
+</p>
+<!--Ecwid Button-->
+            <div class="ecsp ecsp-SingleProduct-v2 ecsp-Product ec-Product-865710225" itemtype="http://schema.org/Product" data-single-product-id="865710225"><div class="ecsp-title" itemprop="name" style="display:none;" content="Strawberry Perfect"></div><div customprop="addtobag"></div></div><script data-cfasync="false" type="text/javascript" src="https://app.ecwid.com/script.js?108752337&data_platform=singleproduct_v2" charset="utf-8"></script><script type="text/javascript">xProduct()</script>
+
+<img class="arrow" src="https://Noah-Website-Assets.s3.us-west-000.backblazeb2.com/Website+Visual+Assets/arrow+for+website+3.png" alt="arrow">
+<!--Streaming Links-->
+            <div class="linkbox">
+                <a class="streamLINK" href="https://open.spotify.com/album/3kiRNSzYDsQamKDl2YpyGi" target="_blank">spotify</a>
+                <a class="streamLINK" href="https://music.apple.com/us/album/what-a-needle-means-to-me/6851790978" target="_blank">apple music</a>
+                <a class="streamLINK" href="https://noahmarkham.bandcamp.com/album/what-a-needle-means-to-me" target="_blank">bandcamp</a>
+                <a class="streamLINK" href="https://music.youtube.com/playlist?list=OLAK5uy_lyxv893OsG9Yfji5Zo9ZCIMzJnM_CoOIY&si=HJ2u0NSfi5B9XOZ7&drli=1" target="_blank">yt music</a>
+                <a class="streamLINK" href="https://www.amazon.com/music/player/albums/B0HXLNVX8M?ref=dm_sh_peQUWId4k1UAhgyx0Jfb4MnB1" target="_blank">amazon</a>
+                <a class="streamLINK" href="https://link.deezer.com/s/35nfLMkSZ0daFFHl5gx1y" target="_blank">deezer</a>
+                <a class="streamLINK" href="https://www.qobuz.com/se-en/album/what-a-needle-means-to-me-noah-markham/mn6b95mz0egkz" target="_blank">qobuz</a>
+                <a class="streamLINK" href="https://tidal.com/album/590424653/u" target="_blank">tidal</a>
+            </div>
+
+            <img class="arrow" src="https://Noah-Website-Assets.s3.us-west-000.backblazeb2.com/Website+Visual+Assets/arrow+for+website+3.png" alt="arrow">
+
+            <img class="pictures" src="https://Noah-Website-Assets.s3.us-west-000.backblazeb2.com/Strawberry+Perfect/16.JPG" alt="">
+
+<!--Mobile Hivemind Button-->
+            <p class="hivemindbtntxtMOBILE">Hivemind Button:&nbsp;<button class="hivemindbtnMOBILE" id="hivemindbtnMOBILE">Tell me what to think!</button></p>
+<!--Hivemind Button-->
+            <p class="hivemindbtntxt">Hivemind Button:&nbsp;<button class="hivemindbtn" id="hivemindbtn">Tell me what to think!</button></p>
+            <div class="added-fade-out" id="messageDisplay" style="display: none;"></div> 
 <!--Social Media Buttons-->
         <div class="socialmediabtnscontainer">
             <a class="socialmediabtn" href="https://www.instagram.com/noahmarkhamnoahmarkham/" target="_blank">
@@ -469,102 +496,13 @@ Retrieved 2026-09-17, License - CC BY-SA 4.0 */
                 <img class="socialmediabtnIMG" src="https://Noah-Website-Assets.s3.us-west-000.backblazeb2.com/Menu+Buttons/Social+Media+Icons/youtube+copy+2.png" alt="yt">
             </a>
         </div>
-
-        
-
-
-<!--Hivemind Button-->
-            <p class="hivemindbtntxt">Hivemind Button:&nbsp;<button class="hivemindbtn" id="hivemindbtn">Tell me what to think!</button></p>
-            <div class="added-fade-out" id="messageDisplay" style="display: none;"></div>  
-    </div>
-
-
-
-<!--Page Container-->
-        <div class="container">  
-
-<!--Mobile Hivemind Button-->
-            <p class="hivemindbtntxtMOBILE">Hivemind Button:&nbsp;<button class="hivemindbtnMOBILE" id="hivemindbtnMOBILE">Tell me what to think!</button></p>
-
-<!--CD Case Column-->
-            <div class="CDcase" onclick="playpause(), togglePlay(), normalspeed()"></div>
-             
-<!--Ecwid Button-->
-            <div class="ecsp ecsp-SingleProduct-v2 ecsp-Product ec-Product-865710225" itemtype="http://schema.org/Product" data-single-product-id="865710225"><div class="ecsp-title" itemprop="name" style="display:none;" content="Strawberry Perfect"></div><div customprop="addtobag"></div></div><script data-cfasync="false" type="text/javascript" src="https://app.ecwid.com/script.js?108752337&data_platform=singleproduct_v2" charset="utf-8"></script><script type="text/javascript">xProduct()</script>
-
-<!--Streaming Links-->
-            <div class="linkbox">
-                <a class="streamLINK" href="https://open.spotify.com/album/0dyp138vU9YB0x5aLTI1sS" target="_blank">spotify</a>
-                <a class="streamLINK" href="https://music.apple.com/us/album/strawberry-perfect/6811964367?uo=4&app=music&at=1001lry3&ct=dashboard" target="_blank">apple music</a>
-                <a class="streamLINK" href="https://noahmarkham.bandcamp.com/album/strawberry-perfect" target="_blank">bandcamp</a>
-                <a class="streamLINK" href="https://music.youtube.com/playlist?list=OLAK5uy_mdpOG_MrxyT4BohPuA5p7DAJhH4ML0Muc&si=Frt1mykTNIUX-BYZ" target="_blank">yt music</a>
-                <a class="streamLINK" href="https://music.amazon.com/albums/B0HJRTSHH1?marketplaceId=ATVPDKIKX0DER&musicTerritory=US&ref=dm_sh_AEc8mP8KX9tAHHjg8W15N9i5A" target="_blank">amazon</a>
-                <a class="streamLINK" href="https://link.deezer.com/s/34pmCHIZiXwZ3e228fWaa" target="_blank">deezer</a>
-                <a class="streamLINK" href="" target="_blank">qobuz</a>
-                <a class="streamLINK" href="https://tidal.com/album/561140151/u" target="_blank">tidal</a>
-            </div>
-
-
-
-
-            <img class="arrow" src="https://Noah-Website-Assets.s3.us-west-000.backblazeb2.com/Website+Visual+Assets/arrow+for+website+3.png" alt="arrow">
-
-<!--Sarah Some Reason YT Embed-->
-            <div class="ytembedbox">
-                <iframe class="ytembed" src="https://www.youtube.com/embed/s-3UunmrZnk?si=LLZM_GZj5CXI5PUl" 
-                    title="YouTube video player" 
-                    frameborder="0" 
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-                    referrerpolicy="strict-origin-when-cross-origin" 
-                    allowfullscreen>
-                </iframe>
-            </div>
-            <img class="arrow" src="https://Noah-Website-Assets.s3.us-west-000.backblazeb2.com/Website+Visual+Assets/arrow+for+website+3.png" alt="arrow">
-
-<!--Alba YT Embed-->
-            <div class="ytembedbox">
-                <iframe class="ytembed" src="https://www.youtube.com/embed/buLLaMcjmt4?si=X8UJHcPEBod2muIL" 
-                    title="YouTube video player" 
-                    frameborder="0" 
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-                    referrerpolicy="strict-origin-when-cross-origin" 
-                    allowfullscreen>
-                </iframe>
-            </div>
-            <img class="arrow" src="https://Noah-Website-Assets.s3.us-west-000.backblazeb2.com/Website+Visual+Assets/arrow+for+website+3.png" alt="arrow">
-
-    <!--Youtube Embeds-->
-            <div class="ytembedbox">
-                <iframe class="ytembed" src="https://www.youtube.com/embed/iGMFK79BpdY?si=gEdX1IEE1sogZWxQ" 
-                    title="YouTube video player" 
-                    frameborder="0" 
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-                    referrerpolicy="strict-origin-when-cross-origin" 
-                    allowfullscreen>
-                </iframe>
-            </div>
-
-            <img class="arrow" src="https://Noah-Website-Assets.s3.us-west-000.backblazeb2.com/Website+Visual+Assets/arrow+for+website+3.png" alt="arrow">
-
-            <div class="ytembedbox">
-                <iframe class="ytembed" src="https://www.youtube.com/embed/qxwc1El8HL0?si=BNkRmxLBkyUX3r95" 
-                    title="YouTube video player" 
-                    frameborder="0" 
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-                    referrerpolicy="strict-origin-when-cross-origin" 
-                    allowfullscreen>
-                </iframe>
-            </div>
-
-                <div class="charactercontainer">
-                    <img class="gilbert" src="https://Noah-Website-Assets.s3.us-west-000.backblazeb2.com/Strawberry+Perfect/NEXT+COVER+(trans).png" alt="noah markham">
-                    <img class="namelessfaceless" src="https://Noah-Website-Assets.s3.us-west-000.backblazeb2.com/LOGO+SCAN+2025+(Keyed+instead+of+object+selection)+(WHITEFACE).png" alt="noah markham">
-                </div>
-            <img class="pictures" src="https://Noah-Website-Assets.s3.us-west-000.backblazeb2.com/Strawberry+Perfect/16.JPG" alt="">
+        <div class="charactercontainer">
+                <img class="gilbert" src="https://Noah-Website-Assets.s3.us-west-000.backblazeb2.com/Strawberry+Perfect/NEXT+COVER+(trans).png" alt="noah markham">
+                <img class="namelessfaceless" src="https://Noah-Website-Assets.s3.us-west-000.backblazeb2.com/LOGO+SCAN+2025+(Keyed+instead+of+object+selection)+(WHITEFACE).png" alt="noah markham">
+        </div>
 
             <div class="footer">asdf</div>
         </div>
-
        
 
 <!--Pop-Up Box-->
